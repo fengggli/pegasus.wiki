@@ -12,7 +12,7 @@ ant dist-release
 * need to run pegasus-init with python2, following instructions from https://pegasus.isi.edu/documentation/tutorial_wf_generation.php
 * Path setup: (https://pegasus.isi.edu/documentation/env.php)
 ```
-export PATH=$HOME/Workspace/pegasus/bin/:$PATH
+export PATH=$HOME/Workspace/pegasus/dist/pegasus-4.9.2/bin/:$PATH
 export PYTHONPATH=`pegasus-config --python`
 export PERL5LIB=`pegasus-config --perl`                                                                                                                                                                                                      
 export CLASSPATH=`pegasus-config --classpath`
