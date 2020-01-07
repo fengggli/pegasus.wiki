@@ -24,4 +24,4 @@ export CLASSPATH=`pegasus-config --classpath`
 
 #### htcondor
 1. condor can be installed using apt-get
-2. but needs extra configurations
+2. but needs extra configurations (https://htcondor.readthedocs.io/en/stable/admin-manual/installation-startup-shutdown-reconfiguration.html)
