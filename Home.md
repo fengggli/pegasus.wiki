@@ -23,8 +23,42 @@ export CLASSPATH=`pegasus-config --classpath`
 ```
 
 #### htcondor
+
+*. Can take a more look at a more recent post at https://htcondor-wiki.cs.wisc.edu/index.cgi/wiki?p=TestingCondorOnLinux
+  ```
+sudo apt-get install \
+    cmake \
+    automake \
+    perl \
+    gcc \
+    libicu-dev \
+    libboost-all-dev \
+    libpcre3-dev \
+    libkeyutils-dev \
+    libkrb5-dev \
+    libssl-dev \
+    uuid-dev \
+    libxml2-dev \
+    libpam-dev \
+    zlibc \
+    libltdl-dev \
+    libtool \
+    byacc \
+    libcurl3-dev \
+    libarchive-tar-perl \
+    libexpat-dev \
+    python-dev \
+    bison \
+    flex \
+    libnss3-dev \
+    libc-ares-dev \
+    libldap-dev
+  ```
+* then follow instructions from here (https://htcondor-wiki.cs.wisc.edu/index.cgi/wiki?p=TestingCondorOnLinux)
+
+Problems with apt-get install htcondor (deprecated):
 1. condor can be installed using apt-get
 2. but needs extra configurations (https://htcondor.readthedocs.io/en/stable/admin-manual/installation-startup-shutdown-reconfiguration.html)
 3. need run condor_init to populate dirs ike /var/log/condor, from [this mail](https://lists.cs.wisc.edu/archive/htcondor-users/2007-October/msg00286.shtml)
 4. still has problem start conda_master.. see here for [user managerment (nonroot)](https://htcondor.readthedocs.io/en/stable/admin-manual/security.html#user-accounts-in-htcondor-on-unix-platforms)
-5. Can take a more look at a more recent post at https://htcondor-wiki.cs.wisc.edu/index.cgi/wiki?p=TestingCondorOnLinux
+   
