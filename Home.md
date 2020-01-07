@@ -7,4 +7,5 @@ export PEGASUS_BUILD_R_MODULES=0
 ant dist-release
 ```
 
-1. gallery of example workflows and run summary. (https://pegasus.isi.edu/workflow_gallery/)
+* gallery of example workflows and run summary. (https://pegasus.isi.edu/workflow_gallery/)
+* https://pegasus.isi.edu/documentation/webinars/#collapse1800
