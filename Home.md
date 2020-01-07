@@ -25,3 +25,5 @@ export CLASSPATH=`pegasus-config --classpath`
 #### htcondor
 1. condor can be installed using apt-get
 2. but needs extra configurations (https://htcondor.readthedocs.io/en/stable/admin-manual/installation-startup-shutdown-reconfiguration.html)
+3. need run condor_init to populate dirs ike /var/log/condor, from [this mail](https://lists.cs.wisc.edu/archive/htcondor-users/2007-October/msg00286.shtml)
+4. still has problem start conda_master..
