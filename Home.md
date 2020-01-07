@@ -21,3 +21,7 @@ export PYTHONPATH=`pegasus-config --python`
 export PERL5LIB=`pegasus-config --perl`                                                                                                                                                                                                      
 export CLASSPATH=`pegasus-config --classpath`
 ```
+
+#### htcondor
+1. condor can be installed using apt-get
+2. but needs extra configurations
