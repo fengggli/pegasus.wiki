@@ -55,6 +55,26 @@ sudo apt-get install \
     libldap-dev
   ```
 * then follow instructions from here (https://htcondor-wiki.cs.wisc.edu/index.cgi/wiki?p=TestingCondorOnLinux)
+* some output
+```
+Condor has been installed into:
+    /home/lifen/software/condor
+
+Configured condor using these configuration files:
+  global: /home/lifen/software/condor/etc/condor_config
+  local:  /home/lifen/software/condor/condor_config.local
+
+In order for Condor to work properly you must set your CONDOR_CONFIG
+environment variable to point to your Condor configuration file:
+/home/lifen/software/condor/etc/condor_config before running Condor
+commands/daemons.
+Created scripts which can be sourced by users to setup their
+Condor environment variables.  These are:
+   sh: /home/lifen/software/condor/condor.sh
+  csh: /home/lifen/software/condor/condor.csh
+
+```
+
 
 Problems with apt-get install htcondor (deprecated):
 1. condor can be installed using apt-get
